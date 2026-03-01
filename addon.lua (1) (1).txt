@@ -1,5 +1,5 @@
 -- // Configuration
-local branding = "my skibidi name" -- Change this to "Custom" or whatever you like!
+local branding = "BY FVSSCRIPTS" -- Change this to "Custom" or whatever you like!
 
 -- // Setup
 local Rayfield = loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
